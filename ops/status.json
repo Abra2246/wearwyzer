@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtIso": "2026-12-11T20:17:37.314Z",
+  "generatedAtIso": "2026-12-12T10:37:33.241Z",
   "overallHealth": "red",
   "automationState": "idle",
   "activeWork": null,
@@ -11,7 +11,7 @@
   },
   "ci": {
     "status": "passing",
-    "lastRunIso": "2026-07-26T06:09:17Z",
+    "lastRunIso": "2026-12-12T09:24:12Z",
     "lastRunUrl": "https://github.com/Abra2246/wearwyzer/actions/runs/30190562235"
   },
   "deployment": {
