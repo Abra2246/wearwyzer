@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtIso": "2026-12-27T01:58:46.187Z",
+  "generatedAtIso": "2026-12-27T08:40:48.272Z",
   "overallState": "live",
   "ceo": {
     "headline": "PR #177 is awaiting review.",
@@ -11,7 +11,7 @@
     "engineering": {
       "wired": true,
       "state": "live",
-      "lastUpdatedIso": "2026-12-27T01:58:46.187Z",
+      "lastUpdatedIso": "2026-12-27T08:40:48.272Z",
       "fetchOk": true,
       "data": {
         "automationState": "review",
@@ -54,13 +54,13 @@
     "deployment": {
       "wired": true,
       "state": "live",
-      "lastUpdatedIso": "2026-12-27T01:58:46.187Z",
+      "lastUpdatedIso": "2026-12-27T08:40:48.272Z",
       "fetchOk": true,
       "data": {
         "status": "healthy",
-        "lastHealthyShaShort": "f2f8e97",
-        "lastDeployIso": "2026-12-26T22:43:59Z",
-        "ageMinutes": 195,
+        "lastHealthyShaShort": "3d5d70a",
+        "lastDeployIso": "2026-12-27T02:00:02Z",
+        "ageMinutes": 401,
         "pagesUrl": "https://abra2246.github.io/wearwyzer/"
       },
       "note": null
@@ -68,7 +68,7 @@
     "content": {
       "wired": true,
       "state": "live",
-      "lastUpdatedIso": "2026-12-27T01:58:46.187Z",
+      "lastUpdatedIso": "2026-12-27T08:40:48.272Z",
       "fetchOk": true,
       "data": {
         "state": "idle",
@@ -95,7 +95,7 @@
     "affiliate": {
       "wired": true,
       "state": "live",
-      "lastUpdatedIso": "2026-12-27T01:58:46.187Z",
+      "lastUpdatedIso": "2026-12-27T08:40:48.272Z",
       "fetchOk": true,
       "data": {
         "state": "below-target",
@@ -135,6 +135,13 @@
     }
   },
   "automationFeed": [
+    {
+      "key": "deploy:3d5d70a",
+      "timestampIso": "2026-12-27T02:00:02Z",
+      "type": "deployed",
+      "summary": "Deployed build 3d5d70a — health checks passed.",
+      "url": "https://github.com/Abra2246/wearwyzer/deployments"
+    },
     {
       "key": "deploy:f2f8e97",
       "timestampIso": "2026-12-26T22:43:59Z",
@@ -476,13 +483,6 @@
       "timestampIso": "2026-12-15T08:33:52Z",
       "type": "deployed",
       "summary": "Deployed build f3941ac — health checks passed.",
-      "url": "https://github.com/Abra2246/wearwyzer/deployments"
-    },
-    {
-      "key": "deploy:442b26f",
-      "timestampIso": "2026-12-14T11:01:50Z",
-      "type": "deployed",
-      "summary": "Deployed build 442b26f — health checks passed.",
       "url": "https://github.com/Abra2246/wearwyzer/deployments"
     }
   ]
